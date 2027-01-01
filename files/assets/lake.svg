@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 440" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#dceffb"/><stop offset="1" stop-color="#a5d3f4"/></linearGradient>
+ <linearGradient id="ridge"><stop stop-color="#b6d8f4"/><stop offset=".5" stop-color="#f7fbff"/><stop offset="1" stop-color="#badcf7"/></linearGradient>
+</defs>
+<path fill="url(#ridge)" d="M0 50Q75 116 134 114T304 191L399 202 585 279H878Q987 214 1072 210T1307 96L1440 44V330H0Z"/>
+<path fill="#a2cbed" d="M0 132Q70 142 163 216T457 307H0ZM1440 142Q1341 166 1291 208T1000 307H1440Z"/>
+<path fill="#78acdb" d="M0 212Q48 225 101 263T289 307H0ZM1440 218Q1375 245 1326 274T1206 307H1440Z"/>
+<path fill="url(#water)" d="M0 307H1440V440H0Z"/>
+<path stroke="#fff" opacity=".85" stroke-linecap="round" stroke-width="3" d="M40 325h98m18 0h57m76 42h170m-110 10h54m118-47h100m207 64h97m16 0h15m-237 25h85m405-83h95m-66 41h139m-1260 28h130m580-81h48"/>
+</svg>
