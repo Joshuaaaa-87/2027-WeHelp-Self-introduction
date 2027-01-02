@@ -1,6 +1,6 @@
 # Joshua Wang | Personal Website
 
-嗨～我是王捷 Joshua，一名從生命科學跨足程式設計與資料科學的學習者。
+嗨～我是王捷 Joshua，一名從生命科學跨足程式設計的學習者。
 
 這是我的個人網站，同時也是申請 WeHelp Academy 第九屆全端工程師培訓營的申請作品。
 
